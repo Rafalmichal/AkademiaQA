@@ -8,12 +8,21 @@ export default defineConfig({
   workers: process.env.CI ? 1 : undefined,
   reporter: 'html',
   use: {
-    trace: 'on-first-retry',
+    baseURL: 'https://the-internet.herokuapp.com',
+    trace: 'on',
   },
   projects: [
     {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
     },
+    // {
+    //   name: 'firefox',
+    //   use: { ...devices['Desktop Firefox'] },
+    // },
+    // {
+    //   name: 'iphone15',
+    //   use: { ...devices['iPhone 15'] },
+    // },
   ],
 });

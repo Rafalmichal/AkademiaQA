@@ -3,8 +3,10 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "pretest": "tsc --noEmit && eslint .",
-    "test": "playwright test"
+    "pretest": "npx tsc --noEmit && eslint .",
+    "test": "npx playwright test",
+    "test:headed": "npm run test -- --headed",
+    "report": "npx playwright show-report"
   },
   "keywords": [],
   "author": "",
@@ -12,7 +14,7 @@
   "description": "",
   "devDependencies": {
     "@eslint/js": "^9.13.0",
-    "@playwright/test": "^1.48.1",
+    "@playwright/test": "^1.56.0",
     "@types/node": "^22.7.7",
     "eslint": "^9.13.0",
     "eslint-config-prettier": "^9.1.0",
